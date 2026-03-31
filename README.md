@@ -1,0 +1,2 @@
+# InventoryApp
+CEO vibecoding harjoitus
