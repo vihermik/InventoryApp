@@ -1,0 +1,27 @@
+{
+  "name": "inventoryapp",
+  "version": "1.0.0",
+  "description": "CEO vibecoding harjoitus",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vihermik/InventoryApp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vihermik/InventoryApp/issues"
+  },
+  "homepage": "https://github.com/vihermik/InventoryApp#readme",
+  "dependencies": {
+    "better-sqlite3": "^12.8.0",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.2"
+  }
+}

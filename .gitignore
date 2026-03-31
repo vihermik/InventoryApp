@@ -1,0 +1,4 @@
+node_modules/
+inventory.db
+*.db-shm
+*.db-wal
